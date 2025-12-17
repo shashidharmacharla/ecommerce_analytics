@@ -1,0 +1,11 @@
+OrderID,OrderDate,CustomerID,Region,Segment,Category,SubCategory,Product,Sales,Profit,Quantity,Discount
+2001,2023-01-05,C001,Asia,Consumer,Technology,Mobiles,iPhone,85000,18000,1,0.10
+2002,2023-01-08,C002,Asia,Corporate,Home Appliances,Kitchen,Mixer Grinder,12000,2500,1,0.05
+2003,2023-01-10,C003,Europe,Consumer,Technology,Laptops,MacBook,145000,35000,1,0.15
+2004,2023-02-01,C004,US,Home Office,Fashion,Men Shirts,Formal Shirt,3000,800,2,0.20
+2005,2023-02-10,C005,US,Consumer,Technology,Accessories,AirPods,22000,5000,1,0.10
+2006,2023-03-05,C006,Asia,Consumer,Home Appliances,Cleaning,Vacuum Cleaner,18000,4000,1,0.00
+2007,2023-03-20,C007,Europe,Corporate,Furniture,Office Chairs,Ergonomic Chair,40000,9000,1,0.05
+2008,2023-04-02,C008,US,Consumer,Fashion,Women Dresses,Summer Dress,6000,1500,2,0.15
+2009,2023-04-15,C009,Asia,Corporate,Technology,Laptops,ThinkPad,98000,22000,1,0.10
+2010,2023-05-01,C010,Europe,Home Office,Home Appliances,Kitchen,Microwave Oven,35000,7000,1,0.05
